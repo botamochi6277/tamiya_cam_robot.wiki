@@ -11,17 +11,17 @@ Strategies, designs and algorithms can help you who use microcontrollers includi
 
 ## Setup
 
-### Boot
-
-1. Insert the SD card into a Raspberry Pi 3 (Model B and B+).
-1. Login the Pi and open a terminal window.
-
 ### Install OS Image and ROS
 
 1. Download OS image including pre-installed ROS from [Ubiquity Robotics](https://downloads.ubiquityrobotics.com/). 
 1. Install [balenaEtcher](https://www.balena.io/etcher/) and [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/index.html).
 1. Format a SD card with SD Memory Card Formatter.
 1. Install Ubiquity Robotics's OS image to the SD card with balenaEtcher
+
+### Boot
+
+1. Insert the SD card into a Raspberry Pi 3 (Model B and B+).
+1. Login the Pi and open a terminal window.
 
 ### Install Package
 

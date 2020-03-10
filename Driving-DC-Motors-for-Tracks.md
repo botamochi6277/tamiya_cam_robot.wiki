@@ -51,20 +51,62 @@ Following wirings are examples. You can change wirings of GPIO and yaml files.
 
 ## Run
 
-- Maker Driver
+### Establish Motor Listener
+
+`tamiya_cam_robot/wheels_listener` is a ROS node controlling DC motors for wheels (tracks) with H-bridge drivers. This node is L298N mode, having no `PWMA` and `PWMB` parameter. On the other hand, the node is TB6612 mode when it reserves `PWMA` and `PWMB` parameters. 
+
+- Maker Drive (L298N)
 
 ```
-rosparam load ~/catkin_ws/src/tamiya_cam_robot/yaml/pigpio_phat.yaml
+rosrun tamiya_cam_robot wheels_listener
+```
+
+When you add no parameters, wheels_listener sets default values ( _AIN1:=17 _AIN2:=18 _BIN1:=27 _BIN2:=22).
+
+When you changed a wiring, you need to remap the pin assignment.
+
+```
+rosrun tamiya_cam_robot wheels_listener _AIN1:=17 _AIN2:=18 _BIN1:=27 _BIN2:=21
 ```
 
 - TB6612
 
-```
-rosparam load ~/catkin_ws/src/tamiya_cam_robot/yaml/pigpio_tb6612.yaml
-```
-
-- Run
+Inputing `PWMA` and `PWMB` set `tamiya_cam_robot/wheels_listener` on TB6612 mode. 
 
 ```
-rosrun tamiya_cam_robot test_run
+rosrun tamiya_cam_robot wheels_listener _AIN1:=22 _AIN2:=27 _PWMA:=17 _BIN1:=13 _BIN2:=19 _PWMB:=26
+```
+
+### Publish Command
+
+`tamiya_cam_robot/wheels_listener` subscribes `/tamiya1/cmd_vel` (`geometry_msgs/Twist`) which is rostopic representing wheels efforts (-1.0 -- 1.0). You can drive the motors with publishing topics to the listener. 
+
+- Forward
+
+```
+rostopic pub -1 /tamiya1/cmd_vel geometry_msgs/Twist  '{linear:  {x: 0.5, y: 0.0, z: 0.0}, angular: {x: 0.0,y: 0.0,z: 0.0}}'
+```
+
+- Backward
+
+```
+rostopic pub -1 /tamiya1/cmd_vel geometry_msgs/Twist  '{linear:  {x: -0.5, y: 0.0, z: 0.0}, angular: {x: 0.0,y: 0.0,z: 0.0}}'
+```
+
+- Turn Right (Clockwise)
+
+```
+rostopic pub -1 /tamiya1/cmd_vel geometry_msgs/Twist  '{linear:  {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0,y: 0.0,z: -0.5}}'
+```
+
+- Turn Left (Counterclockwise)
+
+```
+rostopic pub -1 /tamiya1/cmd_vel geometry_msgs/Twist  '{linear:  {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0,y: 0.0,z: 0.5}}'
+```
+
+- Stop
+
+```
+rostopic pub -1 /tamiya1/cmd_vel geometry_msgs/Twist  '{linear:  {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0,y: 0.0,z: 0.0}}'
 ```

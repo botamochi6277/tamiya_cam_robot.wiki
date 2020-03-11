@@ -7,7 +7,7 @@
 Please run `teleop_L298N.launch`．
 
 ```
-roslaunch tamiya_cam_robot teleop.launch
+roslaunch tamiya_cam_robot teleop_L298N.launch
 ```
 
 #### TB6612
@@ -15,7 +15,7 @@ roslaunch tamiya_cam_robot teleop.launch
 Please run `teleop_tb6612.launch`．
 
 ```
-roslaunch tamiya_cam_robot teleop.launch
+roslaunch tamiya_cam_robot teleop_tb6612.launch
 ```
 
 When you changing a wiring from one of [previous page](https://github.com/botamochi6277/tamiya_cam_robot/wiki/Driving-DC-Motors-for-Tracks), edit the launch files, please. 

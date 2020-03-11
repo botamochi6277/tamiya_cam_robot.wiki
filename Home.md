@@ -11,6 +11,10 @@ Strategies, designs and algorithms can help you who use microcontrollers includi
 
 ## Setup
 
+### Assemble Tamiya Cam-Program Robot
+
+You don't need to assemble shoes and a slot for program bars. 
+
 ### Install OS Image and ROS
 
 1. Download OS image including pre-installed ROS from [Ubiquity Robotics](https://downloads.ubiquityrobotics.com/). 

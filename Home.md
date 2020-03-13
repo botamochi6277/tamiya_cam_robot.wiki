@@ -44,6 +44,7 @@ sudo apt-get install ros-kinetic-roswww
 sudo apt-get install ros-kinetic-rosbridge-suite
 git clone https://github.com/RobotWebTools/web_video_server.git
 git clone https://github.com/GT-RAIL/async_web_server_cpp.git
+git clone git@github.com:botamochi6277/sound_pipes.git
 ```
 
 - Install and Bulid CAMROBO Package

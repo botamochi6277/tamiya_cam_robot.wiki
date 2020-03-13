@@ -1,5 +1,3 @@
-*In Preparation*
-
 CAMROBO has 130-type DC-motor to drive the tracks. Raspberry Pi can control these motors with [H-bridge](https://en.wikipedia.org/wiki/H_bridge) motor drivers and PWM signals from the pi's gpio. 
 In this section, you learn about two motor drivers.
 

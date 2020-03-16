@@ -1,12 +1,12 @@
 ## Get Camera Image with Web Browser
 
-Run a node publishing a camera image, please.
+Attach a web camera, such as [BSW200MBK](https://www.buffalo.jp/product/detail/bsw200mbk.html), to the Pi and run a node publishing a camera image, please.
 
 ```
 rosrun uvc_camera uvc_camera_node
 ```
 
-Please see list of topics with an other terminal.
+Please see a list of topics with another terminal window.
 
 ```bash
 rostopic list
@@ -37,5 +37,5 @@ rosrun web_video_server web_video_server
 Plase access 
 `http://[RaspberryPi's IP address]:8080/stream?topic=/image_raw` and watch the camera image. 
 
-When you use the Pi directly (not ssh), you can watch in 
+When you use the Pi directly (not ssh), you can watch the image in 
 [http://localhost:8080/stream?topic=/image_raw](http://localhost:8080/stream?topic=/image_raw)．

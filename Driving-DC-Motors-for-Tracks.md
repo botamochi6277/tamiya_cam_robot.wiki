@@ -7,13 +7,13 @@ Following wirings are examples. You can change wirings of GPIO and yaml files.
 
 [Cytron Maker Drive](https://www.cytron.io/p-maker-drive-simplifying-h-bridge-motor-driver-for-beginner) is a good choice for beginners. You can drive the motors without microcontrollers with pushing buttons to check wiring. Indicators in this drive show status of output signals for the DC-motors.
 
-![raspi_motor_maker-drive_bb](https://user-images.githubusercontent.com/14128408/75319749-937aac00-58b0-11ea-8559-41958ae29637.png)
+![raspi_motor_maker-drive_bb](https://user-images.githubusercontent.com/14128408/91555155-6dbb8600-e96b-11ea-80cc-359df03ffa61.png)
 
 | Driver | Other Device           |
 |--------|------------------------|
 | M1A (IN)  | Raspi-17            |
-| M2A (IN)  | Raspi-18            |
-| M1B (IN)  | Raspi-27            |
+| M1B (IN)  | Raspi-18            |
+| M2A (IN)  | Raspi-27            |
 | M2B (IN)  | Raspi-22            |
 | M1A (OUT)    | RMotor-YELLOW    |
 | M2A (OUT)    | RMotor-BLUE      |
